@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "675931197602",
+    "project_id": "game1-f22f6",
+    "storage_bucket": "game1-f22f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:675931197602:android:07c65330a9ce142bf547fb",
+        "android_client_info": {
+          "package_name": "com.microlan.ocr.ocr_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAphAFYI_-5Ke77hEEMHMJJZVFlb2DFJEo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
